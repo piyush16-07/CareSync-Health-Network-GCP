@@ -57,9 +57,9 @@ CareSync-Health-Network-GCP/
 - Data quality validation.
 - Interactive Power BI dashboard.
 
-## Dashboard Preview
+## Power BI Dashboard Preview
 
-See the Power BI dashboard in the `powerbi/` folder.
+![CareSync Healthcare Analytics Dashboard](powerbi/caresync-dashboard.png)
 
 ## Demonstration Data
 
