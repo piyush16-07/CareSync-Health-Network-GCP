@@ -59,7 +59,7 @@ CareSync-Health-Network-GCP/
 
 ## Power BI Dashboard Preview
 
-![CareSync Healthcare Analytics Dashboard](powerbi/caresync-dashboard.png)
+![CareSync Dashboard](powerbi/caresync-dashboard.png)
 
 ## Demonstration Data
 
